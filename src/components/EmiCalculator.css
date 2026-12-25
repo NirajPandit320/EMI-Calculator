@@ -63,23 +63,13 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
-  background: #30483c;
-  border-color: #30483c;
-  color: #f7f2e9;
+  background: #f8f7f3;
+  border-color: var(--line);
+  color: var(--ink);
 }
 
 .emi-result-card::after {
-  position: absolute;
-  right: -64px;
-  bottom: -92px;
-  width: 240px;
-  height: 240px;
-  border: 1px solid rgba(229, 118, 82, 0.34);
-  border-radius: 50%;
-  content: '';
-  box-shadow: 0 0 0 22px rgba(229, 118, 82, 0.04), 0 0 0 46px rgba(229, 118, 82, 0.03);
-  pointer-events: none;
+  display: none;
 }
 
 .emi-card-heading {
@@ -87,17 +77,6 @@
   align-items: center;
   gap: 12px;
   margin-bottom: 30px;
-}
-
-.emi-step {
-  color: var(--accent-dark);
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-}
-
-.emi-result-card .emi-step {
-  color: #eaa084;
 }
 
 .emi-card-title {
@@ -287,12 +266,12 @@
 .emi-highlight-box {
   margin: 0 0 27px;
   padding: 20px 0 23px;
-  border-bottom: 1px solid rgba(247, 242, 233, 0.2);
+  border-bottom: 1px solid var(--line);
 }
 
 .emi-result-note {
   margin: -14px 0 2px;
-  color: #b6c3c3;
+  color: var(--muted);
   font-size: 0.76rem;
   line-height: 1.45;
 }
@@ -300,7 +279,7 @@
 .emi-highlight-label {
   display: block;
   margin-bottom: 6px;
-  color: #b6c3c3;
+  color: var(--muted);
   font-size: 0.76rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -314,7 +293,7 @@
 }
 
 .emi-highlight-amount {
-  color: #fffdf9;
+  color: var(--ink);
   font-family: inherit;
   font-size: clamp(2.1rem, 5vw, 3.05rem);
   font-weight: 700;
@@ -323,7 +302,7 @@
 }
 
 .emi-highlight-unit {
-  color: #b6c3c3;
+  color: var(--muted);
   font-size: 0.82rem;
 }
 
@@ -337,24 +316,24 @@
   justify-content: space-between;
   gap: 16px;
   padding: 11px 0;
-  border-bottom: 1px solid rgba(247, 242, 233, 0.14);
+  border-bottom: 1px solid var(--line);
   font-size: 0.83rem;
 }
 
 .emi-breakdown-row dt {
-  color: #b6c3c3;
+  color: var(--muted);
 }
 
 .emi-breakdown-row dd {
   margin: 0;
-  color: #fffdf9;
+  color: var(--ink);
   font-weight: 750;
   font-variant-numeric: tabular-nums;
   text-align: right;
 }
 
 .emi-breakdown-row.is-total dt {
-  color: #f7f2e9;
+  color: var(--ink);
   font-weight: 700;
 }
 
@@ -366,7 +345,7 @@
   display: flex;
   justify-content: space-between;
   margin-bottom: 8px;
-  color: #b6c3c3;
+  color: var(--muted);
   font-size: 0.7rem;
 }
 
@@ -381,12 +360,12 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: #f7f2e9;
+  background: var(--ink);
 }
 
 .emi-summary-line {
   margin: 0 0 12px;
-  color: #b6c3c3;
+  color: var(--muted);
   font-size: 0.75rem;
   line-height: 1.5;
 }
@@ -395,7 +374,7 @@
   position: relative;
   z-index: 1;
   margin: 0;
-  color: #899b9c;
+  color: var(--muted);
   font-size: 0.7rem;
   line-height: 1.45;
 }
